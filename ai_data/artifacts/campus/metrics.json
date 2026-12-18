@@ -1,0 +1,27 @@
+{
+  "cutoff_timestamp": "2026-12-03 23:00:00",
+  "train_rows": 11880,
+  "test_rows": 1680,
+  "lstm_backend": "Pure-NumPy Gated LSTM (BPTT + Adam)",
+  "anomaly_backend": "Robust Residual MAD + Contextual Z-Score",
+  "models": {
+    "Baseline (Seasonal Lag)": {
+      "MAE": 5.313,
+      "RMSE": 9.758,
+      "MAPE_%": 9.63,
+      "R2": 0.867
+    },
+    "XGBoost": {
+      "MAE": 2.606,
+      "RMSE": 5.362,
+      "MAPE_%": 4.54,
+      "R2": 0.9598
+    },
+    "LSTM (Keras)": {
+      "MAE": 3.164,
+      "RMSE": 5.797,
+      "MAPE_%": 5.8,
+      "R2": 0.9531
+    }
+  }
+}
